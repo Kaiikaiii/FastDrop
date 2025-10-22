@@ -1,0 +1,23 @@
+{
+    "items": [
+      {
+        "name": "Classic Burger",
+        "qty": 1,
+        "price": 12.99,
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuACbMKlUNQ4ylXKmPmRpyKq0tvxT7f4PaOM-Y4Or6CG5Mzahww44xCXV7wl1_2EgymFli848A5_yv4bZeVfyFO40RK7iCLkJLKjMj2Mo1dAlFaBORhiV9WDzdDGQlEW-qFGEvUI2GhsCvKbUbvaF4bnSMqvJUzpeJ7QB2J498CTStSPeUIkNasCCxcVwCKHuLuAdvsQd6GH-AgzjgPDIFTh_NecRb1jEhsa9IjQ7BMuKgdvyHBEELJamLIFkPUYQmYxXarzd5unuQQ"
+      },
+      {
+        "name": "Crispy Fries",
+        "qty": 1,
+        "price": 4.50,
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBDYwFE6coaj2Dbk-i82jjd7bBdYHCKpEosuMynxj909KaOYpK6izhudn5WdN-0qgqQrtxk1cNXNGxXxaUfIteYZ2dG9N5qnEX4YMJPTXmFYWL1m5fnfwURxprsOk1JWsofYhLKoZDZVo9WbEh76Z4clFZ3eYjlHI2ZjOqlblH0AAEcfPJDan-sUayapqUpUWodygqcq7Rs6HKsy5U5M-PgaFcs6EqIISps54YFU9wSbzx6h9Y9NFGrcDcLCkpf3vfLKTuuqZa6yY8"
+      },
+      {
+        "name": "Soda Can",
+        "qty": 2,
+        "price": 1.50,
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCzWf-AVeKbeCL1-_nhampSGnbAYN1QKgv427k1XyfbdVKO-lVSjgqzSFMC5MexkWFBYLo3d-wn1xGwlbYErlGhejC-qfvHvr8LJTpjAA4bP5UDxkIvJy8-rU6ufwQlxr4m_Hk64MaJ5NsrIPLj00RCtNZqdPzWYTuHmbk5blKXTJe72YqEl_4JjGp5f8GsFWArVXic52XsNcAACAuC0bdElBxIcbxdqE2cvZDtr9Ye4MENHI7RoCIEPI05n45haMDHPBBE5BTbPC8"
+      }
+    ]
+  }
+  
